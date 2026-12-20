@@ -1,0 +1,35 @@
+{
+  "name": "cooking-card",
+  "version": "1.0.0",
+  "description": "Convert any dish, recipe, URL, or fridge ingredients into a beginner-friendly, left-to-right pure-SVG cooking card.",
+  "author": {
+    "name": "cooking-card contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cooking",
+    "recipes",
+    "svg",
+    "cooking-for-engineers",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Cooking Card",
+    "shortDescription": "Beginner-friendly tabular recipe SVGs",
+    "longDescription": "Convert any dish name, fridge ingredient list, pasted recipe, or recipe URL into a beginner-friendly, left-to-right pure-SVG cooking card with clear heat cues, timings, and done criteria.",
+    "developerName": "cooking-card contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Instructions"
+    ],
+    "defaultPrompt": [
+      "Make a cooking card for classic fudgy brownies",
+      "I have broccoli, penne, garlic, butter — turn that into a cooking card",
+      "Create a cooking card for Punjabi rajma masala"
+    ],
+    "brandColor": "#F59E0B",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

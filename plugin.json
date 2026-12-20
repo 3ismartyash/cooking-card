@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cooking-card",
+  "version": "1.0.0",
+  "description": "Convert any dish, recipe, URL, or fridge ingredients into a beginner-friendly, left-to-right pure-SVG cooking card.",
+  "author": {
+    "name": "cooking-card contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cooking",
+    "recipes",
+    "svg",
+    "cooking-for-engineers",
+    "skills"
+  ]
+}

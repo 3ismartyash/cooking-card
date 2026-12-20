@@ -1,0 +1,25 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+
+# Local packaged skill archives
+*.zip
+dist/

@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1080 600"
+     width="1080"
+     height="600"
+     font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+
+  <defs>
+    <marker id="connector-arrow"
+            viewBox="0 0 10 10"
+            refX="8"
+            refY="5"
+            markerWidth="6"
+            markerHeight="6"
+            orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#6B635B" />
+    </marker>
+
+    <linearGradient id="grad-water" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20" />
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.00" />
+    </linearGradient>
+
+    <linearGradient id="grad-heat" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#C2410C" stop-opacity="0.46" />
+      <stop offset="50%" stop-color="#EA580C" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.02" />
+    </linearGradient>
+
+    <linearGradient id="grad-cool" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.00" />
+    </linearGradient>
+
+    <symbol id="icon-droplet" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2.5C12 2.5 6 9.5 6 14.5a6 6 0 0 0 12 0C18 9.5 12 2.5 12 2.5z" />
+      <path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5" />
+    </symbol>
+
+    <symbol id="icon-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2.5C12 2.5 18 8.5 18 14a6 6 0 0 1-12 0c0-2.5 1.2-4.8 2.7-6.5.3 1.8 1.5 3 2.5 3 0-3.2.8-5.6.8-8z" />
+    </symbol>
+
+    <symbol id="icon-cooker" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 11h16v6a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-6z" />
+      <path d="M2 12.5h2M20 12.5h2" />
+      <path d="M5 11c0-2.2 3.1-3.5 7-3.5s7 1.3 7 3.5" />
+      <path d="M12 4.5v3M10.5 4.5h3" />
+    </symbol>
+
+    <symbol id="icon-snowflake" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2v20M3.34 7l17.32 10M20.66 7L3.34 17M9.5 4.5L12 6.8l2.5-2.3M9.5 19.5L12 17.2l2.5 2.3" />
+    </symbol>
+
+    <symbol id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" />
+    </symbol>
+
+    <symbol id="icon-bowl" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 10h18a9 9 0 0 1-18 0z" />
+      <path d="M8 20h8M16.5 4L14 10" />
+    </symbol>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1080" height="600" fill="#F6F1E7" data-role="canvas" />
+
+  <!-- Split Header Band (y=0, h=88) -->
+  <g id="section-header-title">
+    <rect x="0" y="0" width="588" height="88" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="header" />
+    <text x="20" y="50" font-size="34" font-weight="700" letter-spacing="1" fill="#1E1B18">
+      <tspan x="20" dy="0">GARLIC BUTTER PASTA</tspan>
+    </text>
+    <text x="20" y="73" font-size="11" font-weight="600" letter-spacing="0.8" fill="#6B635B">
+      <tspan x="20" dy="0">VEGETARIAN · STOVETOP</tspan>
+    </text>
+  </g>
+
+  <g id="section-header-serves">
+    <rect x="588" y="0" width="132" height="88" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="header" />
+    <text x="604" y="28" font-size="11" font-weight="700" letter-spacing="0.8" fill="#6B635B">
+      <tspan x="604" dy="0">SERVES</tspan>
+    </text>
+    <text x="604" y="60" font-size="22" font-weight="700" fill="#1E1B18">
+      <tspan x="604" dy="0">02</tspan>
+    </text>
+  </g>
+
+  <g id="section-header-time">
+    <rect x="720" y="0" width="156" height="88" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="header" />
+    <text x="736" y="28" font-size="11" font-weight="700" letter-spacing="0.8" fill="#6B635B">
+      <tspan x="736" dy="0">ACTIVE TIME</tspan>
+    </text>
+    <text x="736" y="58" font-size="22" font-weight="700" fill="#1E1B18">
+      <tspan x="736" dy="0">15 MIN</tspan>
+    </text>
+    <text x="736" y="76" font-size="10" font-weight="600" letter-spacing="0.5" fill="#6B635B">
+      <tspan x="736" dy="0">TOTAL: 19 MIN</tspan>
+    </text>
+  </g>
+
+  <g id="section-header-equipment">
+    <rect x="876" y="0" width="204" height="88" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="header" />
+    <text x="892" y="28" font-size="11" font-weight="700" letter-spacing="0.8" fill="#6B635B">
+      <tspan x="892" dy="0">EQUIPMENT</tspan>
+    </text>
+    <text x="892" y="50" font-size="14" font-weight="700" fill="#1E1B18">
+      <tspan x="892" dy="0">POT &amp;</tspan>
+      <tspan x="892" dy="18">12&quot; SKILLET</tspan>
+    </text>
+  </g>
+
+  <!-- Setup Banner (y=88, h=44) -->
+  <g id="section-setup">
+    <rect x="0" y="88" width="1080" height="44" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="setup" />
+    <text x="16" y="114" font-size="11" font-weight="700" letter-spacing="0.6" fill="#9A3412">
+      <tspan x="16" dy="0">SETUP:</tspan>
+    </text>
+    <text x="72" y="114" font-size="13" fill="#1E1B18">
+      <tspan x="72" dy="0">Bring 2.5 L (10 cups) salted water to a rolling boil; slice garlic thinly and finely grate Parmesan.</tspan>
+    </text>
+  </g>
+
+  <!-- Connected 4-Column Grid (280 | 260 | 260 | 280, y=132..564) -->
+  <!-- Column 1: 6 Numbered Ingredient Rows (x=0, w=280, h=72 each) -->
+  <g id="cell-ingredient-0">
+    <rect x="0" y="132" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="151" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">01</tspan>
+    </text>
+    <text x="16" y="171" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">225g (8 oz) Spaghetti</tspan>
+    </text>
+    <text x="16" y="190" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">+ 120 ml (1/2 cup) pasta water</tspan>
+    </text>
+  </g>
+
+  <g id="cell-ingredient-1">
+    <rect x="0" y="204" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="223" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">02</tspan>
+    </text>
+    <text x="16" y="243" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">45g (3 tbsp) Butter</tspan>
+    </text>
+    <text x="16" y="262" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">+ 15 ml (1 tbsp) olive oil</tspan>
+    </text>
+  </g>
+
+  <g id="cell-ingredient-2">
+    <rect x="0" y="276" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="295" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">03</tspan>
+    </text>
+    <text x="16" y="315" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">4 cloves Fresh Garlic</tspan>
+    </text>
+    <text x="16" y="334" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">thinly sliced</tspan>
+    </text>
+  </g>
+
+  <g id="cell-ingredient-3">
+    <rect x="0" y="348" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="367" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">04</tspan>
+    </text>
+    <text x="16" y="387" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">1g (1/4 tsp) Chili Flakes</tspan>
+    </text>
+    <text x="16" y="406" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">optional gentle warmth</tspan>
+    </text>
+  </g>
+
+  <g id="cell-ingredient-4">
+    <rect x="0" y="420" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="439" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">05</tspan>
+    </text>
+    <text x="16" y="459" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">45g (1/2 cup) Parmesan</tspan>
+    </text>
+    <text x="16" y="478" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">finely grated</tspan>
+    </text>
+  </g>
+
+  <g id="cell-ingredient-5">
+    <rect x="0" y="492" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="511" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">06</tspan>
+    </text>
+    <text x="16" y="531" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">8g (2 tbsp) Parsley</tspan>
+    </text>
+    <text x="16" y="550" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">+ 15 ml (1 tbsp) lemon juice</tspan>
+    </text>
+  </g>
+
+  <!-- Column 2 (Stage 1): x=280, w=260 -->
+  <!-- Row 01 (y=132, h=72): BOIL PASTA + #grad-water + #icon-droplet -->
+  <g id="cell-action-s1-boil">
+    <rect x="280" y="132" width="260" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="action" />
+    <rect x="280" y="132" width="260" height="72" rx="0"
+          fill="url(#grad-water)" stroke="none" shape-rendering="crispEdges" data-role="overlay" />
+    <use href="#icon-droplet" x="296" y="141" width="15" height="15" color="#0F766E" />
+    <text x="316" y="154" font-size="13.5" font-weight="700" fill="#0F766E">
+      <tspan x="316" dy="0">BOIL PASTA:</tspan>
+    </text>
+    <text x="296" y="173" font-size="12" font-weight="700" fill="#0F766E">
+      <tspan x="296" dy="0">High boil · 8–10 min · save cup</tspan>
+    </text>
+    <text x="296" y="191" font-size="11.5" font-style="italic" fill="#575049">
+      <tspan x="296" dy="0">Done when: tender, firm bite</tspan>
+    </text>
+  </g>
+
+  <!-- Rows 02-04 (y=204, h=216): INFUSE GARLIC + #grad-heat + #icon-flame -->
+  <g id="cell-action-s1-garlic">
+    <rect x="280" y="204" width="260" height="216" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="action" />
+    <rect x="280" y="204" width="260" height="216" rx="0"
+          fill="url(#grad-heat)" stroke="none" shape-rendering="crispEdges" data-role="overlay" />
+    <use href="#icon-flame" x="296" y="247" width="15" height="15" color="#9A3412" />
+    <text x="316" y="260" font-size="14" font-weight="700" fill="#9A3412">
+      <tspan x="316" dy="0">INFUSE GARLIC:</tspan>
+    </text>
+    <text x="296" y="280" font-size="12" font-weight="700" fill="#C2410C">
+      <tspan x="296" dy="0">Med-Low · 2–3 min</tspan>
+    </text>
+    <text x="296" y="304" font-size="13" fill="#1E1B18">
+      <tspan x="296" dy="0">Warm butter &amp; oil; swirl</tspan>
+      <tspan x="296" dy="18">garlic &amp; flakes gently</tspan>
+      <tspan x="296" dy="18">without browning.</tspan>
+    </text>
+    <text x="296" y="366" font-size="12" font-style="italic" fill="#575049">
+      <tspan x="296" dy="0">Done: fragrant, pale gold</tspan>
+    </text>
+  </g>
+
+  <!-- Row 05 (y=420, h=72): CHEESE PREP flat #F6F1E7 + #icon-bowl -->
+  <g id="cell-action-s1-cheese">
+    <rect x="280" y="420" width="260" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="action" />
+    <use href="#icon-bowl" x="296" y="429" width="15" height="15" color="#4A443E" />
+    <text x="316" y="442" font-size="13.5" font-weight="700" fill="#1E1B18">
+      <tspan x="316" dy="0">CHEESE PREP:</tspan>
+    </text>
+    <text x="296" y="461" font-size="13" fill="#4A443E">
+      <tspan x="296" dy="0">Keep grated cheese beside pan.</tspan>
+    </text>
+    <text x="296" y="479" font-size="11.5" font-style="italic" fill="#575049">
+      <tspan x="296" dy="0">Added off boil in Stage 2</tspan>
+    </text>
+  </g>
+
+  <!-- Row 06 (y=492, h=72): GARNISH PREP flat #F6F1E7 + #icon-bowl -->
+  <g id="cell-action-s1-garnish">
+    <rect x="280" y="492" width="260" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="action" />
+    <use href="#icon-bowl" x="296" y="501" width="15" height="15" color="#4A443E" />
+    <text x="316" y="514" font-size="13.5" font-weight="700" fill="#1E1B18">
+      <tspan x="316" dy="0">GARNISH PREP:</tspan>
+    </text>
+    <text x="296" y="533" font-size="13" fill="#4A443E">
+      <tspan x="296" dy="0">Keep parsley &amp; lemon ready.</tspan>
+    </text>
+    <text x="296" y="551" font-size="11.5" font-style="italic" fill="#575049">
+      <tspan x="296" dy="0">Enters off-heat at finish</tspan>
+    </text>
+  </g>
+
+  <!-- Column 3 (Stage 2): x=540, w=260 -->
+  <!-- Rows 01-05 (y=132, h=360): EMULSIFY SAUCE + #grad-heat + #icon-flame -->
+  <g id="cell-action-s2-emulsify">
+    <rect x="540" y="132" width="260" height="360" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="action" />
+    <rect x="540" y="132" width="260" height="360" rx="0"
+          fill="url(#grad-heat)" stroke="none" shape-rendering="crispEdges" data-role="overlay" />
+    <use href="#icon-flame" x="556" y="237" width="15" height="15" color="#9A3412" />
+    <text x="576" y="250" font-size="14" font-weight="700" fill="#9A3412">
+      <tspan x="576" dy="0">EMULSIFY SAUCE:</tspan>
+    </text>
+    <text x="556" y="270" font-size="12" font-weight="700" fill="#C2410C">
+      <tspan x="556" dy="0">Low heat · 2 min</tspan>
+    </text>
+    <text x="556" y="294" font-size="13" fill="#1E1B18">
+      <tspan x="556" dy="0">Toss pasta, garlic oil &amp;</tspan>
+      <tspan x="556" dy="18">half pasta water; add</tspan>
+      <tspan x="556" dy="18">Parmesan off boil &amp; stir</tspan>
+      <tspan x="556" dy="18">briskly into emulsion.</tspan>
+    </text>
+    <text x="556" y="374" font-size="12" font-style="italic" fill="#575049">
+      <tspan x="556" dy="0">Done: silky, no clumps</tspan>
+    </text>
+  </g>
+
+  <!-- Row 06 (y=492, h=72): FINISHING HOLD flat #F6F1E7 + #icon-bowl -->
+  <g id="cell-action-s2-hold">
+    <rect x="540" y="492" width="260" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="action" />
+    <use href="#icon-bowl" x="556" y="501" width="15" height="15" color="#4A443E" />
+    <text x="576" y="514" font-size="13.5" font-weight="700" fill="#1E1B18">
+      <tspan x="576" dy="0">FINISHING HOLD:</tspan>
+    </text>
+    <text x="556" y="533" font-size="13" fill="#4A443E">
+      <tspan x="556" dy="0">Enters off-heat at final toss.</tspan>
+    </text>
+    <text x="556" y="551" font-size="11.5" font-style="italic" fill="#575049">
+      <tspan x="556" dy="0">Preserves bright herb aroma</tspan>
+    </text>
+  </g>
+
+  <!-- Column 4 (Final): x=800, w=280, Rows 01-06 (y=132, h=432) -> FINISH & SERVE flat #F6F1E7 + #icon-bowl -->
+  <g id="cell-final">
+    <rect x="800" y="132" width="280" height="432" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="final" />
+    <use href="#icon-bowl" x="816" y="282" width="15" height="15" color="#4A443E" />
+    <text x="836" y="295" font-size="14" font-weight="700" fill="#1E1B18">
+      <tspan x="836" dy="0">FINISH &amp; SERVE:</tspan>
+    </text>
+    <text x="816" y="315" font-size="12" font-weight="700" fill="#4A443E">
+      <tspan x="816" dy="0">Off heat · 1 min</tspan>
+    </text>
+    <text x="816" y="339" font-size="13" fill="#1E1B18">
+      <tspan x="816" dy="0">Remove from heat; toss with</tspan>
+      <tspan x="816" dy="18">parsley, lemon juice &amp; splash</tspan>
+      <tspan x="816" dy="18">of pasta water if tight.</tspan>
+    </text>
+    <text x="816" y="401" font-size="12" font-style="italic" fill="#575049">
+      <tspan x="816" dy="0">Done: glossy &amp; bright</tspan>
+    </text>
+  </g>
+
+  <!-- Footer Strip (y=564, h=36) -->
+  <g id="section-footer">
+    <rect x="0" y="564" width="1080" height="36" rx="0"
+          fill="#EDE6D8" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="footer" />
+    <text x="16" y="586" font-size="12.5" font-weight="700" fill="#9A3412">
+      <tspan x="16" dy="0">WATCH-OUT:</tspan>
+    </text>
+    <text x="108" y="586" font-size="12.5" fill="#1E1B18">
+      <tspan x="108" dy="0">Never brown garlic or add Parmesan over high heat, or garlic turns bitter and cheese clumps.</tspan>
+    </text>
+  </g>
+
+</svg>

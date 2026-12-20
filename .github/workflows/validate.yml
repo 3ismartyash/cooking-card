@@ -1,0 +1,26 @@
+name: Validate
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Validate example SVGs
+        run: python3 scripts/validate_svg.py --all
+      - name: Check skill mirrors
+        run: python3 scripts/sync_skills.py --check
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Check whitespace and conflict markers
+        run: git diff --check
+      - name: Build and check release packages
+        run: python3 scripts/release.py

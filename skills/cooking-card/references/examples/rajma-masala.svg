@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1080 572"
+     width="1080"
+     height="572"
+     font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+
+  <defs>
+    <marker id="connector-arrow"
+            viewBox="0 0 10 10"
+            refX="8"
+            refY="5"
+            markerWidth="6"
+            markerHeight="6"
+            orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#6B635B" />
+    </marker>
+
+    <linearGradient id="grad-water" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20" />
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.00" />
+    </linearGradient>
+
+    <linearGradient id="grad-heat" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#C2410C" stop-opacity="0.46" />
+      <stop offset="50%" stop-color="#EA580C" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.02" />
+    </linearGradient>
+
+    <linearGradient id="grad-cool" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.00" />
+    </linearGradient>
+
+    <symbol id="icon-droplet" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2.5C12 2.5 6 9.5 6 14.5a6 6 0 0 0 12 0C18 9.5 12 2.5 12 2.5z" />
+      <path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5" />
+    </symbol>
+
+    <symbol id="icon-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2.5C12 2.5 18 8.5 18 14a6 6 0 0 1-12 0c0-2.5 1.2-4.8 2.7-6.5.3 1.8 1.5 3 2.5 3 0-3.2.8-5.6.8-8z" />
+    </symbol>
+
+    <symbol id="icon-cooker" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 11h16v6a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-6z" />
+      <path d="M2 12.5h2M20 12.5h2" />
+      <path d="M5 11c0-2.2 3.1-3.5 7-3.5s7 1.3 7 3.5" />
+      <path d="M12 4.5v3M10.5 4.5h3" />
+    </symbol>
+
+    <symbol id="icon-snowflake" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2v20M3.34 7l17.32 10M20.66 7L3.34 17M9.5 4.5L12 6.8l2.5-2.3M9.5 19.5L12 17.2l2.5 2.3" />
+    </symbol>
+
+    <symbol id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" />
+    </symbol>
+
+    <symbol id="icon-bowl" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 10h18a9 9 0 0 1-18 0z" />
+      <path d="M8 20h8M16.5 4L14 10" />
+    </symbol>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1080" height="572" fill="#F6F1E7" data-role="canvas" />
+
+  <!-- Split Header Band (y=0, h=88) -->
+  <g id="section-header-title">
+    <rect x="0" y="0" width="588" height="88" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="header" />
+    <text x="20" y="50" font-size="34" font-weight="700" letter-spacing="1" fill="#1E1B18">
+      <tspan x="20" dy="0">RAJMA MASALA</tspan>
+    </text>
+    <text x="20" y="73" font-size="11" font-weight="600" letter-spacing="0.8" fill="#6B635B">
+      <tspan x="20" dy="0">VEGAN · PUNJABI COMFORT CURRY</tspan>
+    </text>
+  </g>
+
+  <g id="section-header-serves">
+    <rect x="588" y="0" width="132" height="88" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="header" />
+    <text x="604" y="28" font-size="11" font-weight="700" letter-spacing="0.8" fill="#6B635B">
+      <tspan x="604" dy="0">SERVES</tspan>
+    </text>
+    <text x="604" y="60" font-size="22" font-weight="700" fill="#1E1B18">
+      <tspan x="604" dy="0">02</tspan>
+    </text>
+  </g>
+
+  <g id="section-header-time">
+    <rect x="720" y="0" width="156" height="88" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="header" />
+    <text x="736" y="28" font-size="11" font-weight="700" letter-spacing="0.8" fill="#6B635B">
+      <tspan x="736" dy="0">ACTIVE TIME</tspan>
+    </text>
+    <text x="736" y="58" font-size="22" font-weight="700" fill="#1E1B18">
+      <tspan x="736" dy="0">25 MIN</tspan>
+    </text>
+    <text x="736" y="76" font-size="10" font-weight="600" letter-spacing="0.5" fill="#6B635B">
+      <tspan x="736" dy="0">TOTAL: 8H 25M</tspan>
+    </text>
+  </g>
+
+  <g id="section-header-equipment">
+    <rect x="876" y="0" width="204" height="88" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="header" />
+    <text x="892" y="28" font-size="11" font-weight="700" letter-spacing="0.8" fill="#6B635B">
+      <tspan x="892" dy="0">EQUIPMENT</tspan>
+    </text>
+    <text x="892" y="50" font-size="14" font-weight="700" fill="#1E1B18">
+      <tspan x="892" dy="0">PRESSURE COOKER</tspan>
+      <tspan x="892" dy="18">&amp; GAS STOVE</tspan>
+    </text>
+  </g>
+
+  <!-- Night Before Banner (y=88, h=44) -->
+  <g id="section-night-before">
+    <rect x="0" y="88" width="1080" height="44" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="setup" />
+    <rect x="0" y="88" width="1080" height="44" rx="0"
+          fill="url(#grad-water)" stroke="none" shape-rendering="crispEdges" data-role="overlay" />
+    <use href="#icon-droplet" x="16" y="102" width="15" height="15" color="#0F766E" />
+    <text x="36" y="114" font-size="11" font-weight="700" letter-spacing="0.6" fill="#0F766E">
+      <tspan x="36" dy="0">NIGHT BEFORE:</tspan>
+    </text>
+    <text x="142" y="114" font-size="13" fill="#1E1B18">
+      <tspan x="142" dy="0">Rinse 120g (1/2 cup) dried rajma; soak in 750 ml (3 cups) fresh water 8h overnight, then drain.</tspan>
+    </text>
+  </g>
+
+  <!-- Setup Banner (y=132, h=44) -->
+  <g id="section-setup">
+    <rect x="0" y="132" width="1080" height="44" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="setup" />
+    <text x="16" y="158" font-size="11" font-weight="700" letter-spacing="0.6" fill="#9A3412">
+      <tspan x="16" dy="0">SETUP:</tspan>
+    </text>
+    <text x="72" y="158" font-size="13" fill="#1E1B18">
+      <tspan x="72" dy="0">Finely dice onion, blend tomatoes smooth in mixer-grinder, and measure spices before lighting stove.</tspan>
+    </text>
+  </g>
+
+  <!-- Connected 3-Column Grid (280 | 370 | 430, y=176..536) -->
+  <!-- Column 1: 5 Numbered Ingredient Rows (x=0, w=280, h=72 each) -->
+  <g id="cell-ingredient-0">
+    <rect x="0" y="176" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="195" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">01</tspan>
+    </text>
+    <text x="16" y="215" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">120g (1/2 cup) Rajma</tspan>
+    </text>
+    <text x="16" y="234" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">+ 480 ml water &amp; 1/2 tsp salt</tspan>
+    </text>
+  </g>
+
+  <g id="cell-ingredient-1">
+    <rect x="0" y="248" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="267" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">02</tspan>
+    </text>
+    <text x="16" y="287" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">15 ml (1 tbsp) Oil</tspan>
+    </text>
+    <text x="16" y="306" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">+ 1/2 tsp cumin &amp; 1 bay leaf</tspan>
+    </text>
+  </g>
+
+  <g id="cell-ingredient-2">
+    <rect x="0" y="320" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="339" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">03</tspan>
+    </text>
+    <text x="16" y="359" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">110g (1 med) Red Onion</tspan>
+    </text>
+    <text x="16" y="378" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">finely diced; + ginger-garlic</tspan>
+    </text>
+  </g>
+
+  <g id="cell-ingredient-3">
+    <rect x="0" y="392" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="411" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">04</tspan>
+    </text>
+    <text x="16" y="431" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">160g (2 med) Tomatoes</tspan>
+    </text>
+    <text x="16" y="450" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">pureed + turmeric, chili, cor.</tspan>
+    </text>
+  </g>
+
+  <g id="cell-ingredient-4">
+    <rect x="0" y="464" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="483" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">05</tspan>
+    </text>
+    <text x="16" y="503" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">1/2 tsp Garam Masala</tspan>
+    </text>
+    <text x="16" y="522" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">+ 2 tbsp fresh chopped cilantro</tspan>
+    </text>
+  </g>
+
+  <!-- Column 2 (Stage 1): x=280, w=370 -->
+  <!-- Row 01 (y=176, h=72): PRESSURE COOK + #grad-heat + #icon-cooker -->
+  <g id="cell-action-s1-cooker">
+    <rect x="280" y="176" width="370" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="action" />
+    <rect x="280" y="176" width="370" height="72" rx="0"
+          fill="url(#grad-heat)" stroke="none" shape-rendering="crispEdges" data-role="overlay" />
+    <use href="#icon-cooker" x="296" y="185" width="15" height="15" color="#9A3412" />
+    <text x="316" y="198" font-size="14" font-weight="700" fill="#9A3412">
+      <tspan x="316" dy="0">PRESSURE COOK</tspan>
+    </text>
+    <text x="296" y="217" font-size="12" font-weight="700" fill="#C2410C">
+      <tspan x="296" dy="0">High 1 whistle, Low 3 whistles · Natural release</tspan>
+    </text>
+    <text x="296" y="236" font-size="12" font-style="italic" fill="#575049">
+      <tspan x="296" dy="0">Cook ~15 min · Done when: beans mash cleanly</tspan>
+    </text>
+  </g>
+
+  <!-- Rows 02-04 (y=248, h=216): SAUTE MASALA + #grad-heat + #icon-flame -->
+  <g id="cell-action-s1-masala">
+    <rect x="280" y="248" width="370" height="216" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="action" />
+    <rect x="280" y="248" width="370" height="216" rx="0"
+          fill="url(#grad-heat)" stroke="none" shape-rendering="crispEdges" data-role="overlay" />
+    <use href="#icon-flame" x="296" y="275" width="15" height="15" color="#9A3412" />
+    <text x="316" y="288" font-size="14" font-weight="700" fill="#9A3412">
+      <tspan x="316" dy="0">SAUTE MASALA</tspan>
+    </text>
+    <text x="296" y="308" font-size="12" font-weight="700" fill="#C2410C">
+      <tspan x="296" dy="0">MEDIUM FLAME · 12–14 MIN</tspan>
+    </text>
+    <text x="296" y="332" font-size="13" fill="#1E1B18">
+      <tspan x="296" dy="0">Crackle cumin &amp; bay in hot oil; fry onions</tspan>
+      <tspan x="296" dy="18">until deep golden brown, then sauté</tspan>
+      <tspan x="296" dy="18">ginger-garlic 1 min and cook tomato</tspan>
+      <tspan x="296" dy="18">puree with dry spices into a thick paste.</tspan>
+    </text>
+    <text x="296" y="414" font-size="12" font-style="italic" fill="#575049">
+      <tspan x="296" dy="0">Done when: oil glints cleanly at edges</tspan>
+    </text>
+  </g>
+
+  <!-- Row 05 (y=464, h=72): AROMATICS PREP flat #F6F1E7 + #icon-bowl -->
+  <g id="cell-action-s1-aromatics">
+    <rect x="280" y="464" width="370" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="action" />
+    <use href="#icon-bowl" x="296" y="473" width="15" height="15" color="#4A443E" />
+    <text x="316" y="486" font-size="13" font-weight="700" fill="#1E1B18">
+      <tspan x="316" dy="0">AROMATICS PREP · NO HEAT · 1 MIN</tspan>
+    </text>
+    <text x="296" y="505" font-size="13" fill="#4A443E">
+      <tspan x="296" dy="0">Measure garam masala &amp; chop fresh cilantro.</tspan>
+    </text>
+    <text x="296" y="523" font-size="11.5" font-style="italic" fill="#575049">
+      <tspan x="296" dy="0">Done when: ready beside stove for finish</tspan>
+    </text>
+  </g>
+
+  <!-- Column 3 (Final): x=650, w=430, Rows 01-05 (y=176, h=360) -> SIMMER TOGETHER + #grad-heat + #icon-flame -->
+  <g id="cell-final">
+    <rect x="650" y="176" width="430" height="360" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="final" />
+    <rect x="650" y="176" width="430" height="360" rx="0"
+          fill="url(#grad-heat)" stroke="none" shape-rendering="crispEdges" data-role="overlay" />
+    <use href="#icon-flame" x="668" y="275" width="15" height="15" color="#9A3412" />
+    <text x="688" y="288" font-size="14" font-weight="700" fill="#9A3412">
+      <tspan x="688" dy="0">SIMMER TOGETHER</tspan>
+    </text>
+    <text x="668" y="308" font-size="12" font-weight="700" fill="#C2410C">
+      <tspan x="668" dy="0">SIM / LOWEST FLAME · 12–15 MIN</tspan>
+    </text>
+    <text x="668" y="332" font-size="13" fill="#1E1B18">
+      <tspan x="668" dy="0">Transfer boiled rajma and starchy broth into</tspan>
+      <tspan x="668" dy="18">sautéed masala. Mash ~15 beans with spoon</tspan>
+      <tspan x="668" dy="18">to thicken gravy naturally; simmer uncovered,</tspan>
+      <tspan x="668" dy="18">then stir in garam masala &amp; cilantro.</tspan>
+    </text>
+    <text x="668" y="414" font-size="12" font-style="italic" fill="#575049">
+      <tspan x="668" dy="0">Done when: creamy gravy coats tender beans</tspan>
+    </text>
+  </g>
+
+  <!-- Footer Strip (y=536, h=36) -->
+  <g id="section-footer">
+    <rect x="0" y="536" width="1080" height="36" rx="0"
+          fill="#EDE6D8" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="footer" />
+    <text x="16" y="558" font-size="12.5" font-weight="700" fill="#9A3412">
+      <tspan x="16" dy="0">WATCH-OUT:</tspan>
+    </text>
+    <text x="108" y="558" font-size="12.5" fill="#1E1B18">
+      <tspan x="108" dy="0">Always let pressure drop naturally before opening lid, and mash a few beans instead of adding cream.</tspan>
+    </text>
+  </g>
+
+</svg>

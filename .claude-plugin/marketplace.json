@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "cooking-card",
+  "description": "Beginner-friendly, left-to-right pure-SVG cooking card skill for turning dishes, recipes, URLs, or fridge ingredients into visual cooking charts.",
+  "owner": {
+    "name": "cooking-card contributors"
+  },
+  "plugins": [
+    {
+      "name": "cooking-card",
+      "description": "Convert any dish, recipe, URL, or fridge ingredients into a beginner-friendly, left-to-right pure-SVG cooking card.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Cooking Card Pure-SVG Template (Stoneware & Terracotta Culinary Print · 3-Column Standard)
+  Spec: cooking-card/skills/cooking-card/references/svg-spec.md
+
+  Rules summary:
+  - Pure SVG 1.1/2.0 only: forbid foreignObject, script, external image URLs, javascript URIs, and external font rules.
+  - Connected zero-gap architectural grid: 1080px width, 0px outer padding, 0px gutters, rx="0", shape-rendering="crispEdges".
+  - Structural container <rect>s MUST carry data-role="cell" and data-cell-type="<type>".
+  - Background rect uses data-role="canvas"; directional gradient overlays use data-role="overlay" (NEVER data-role="cell").
+  - Micro-icons reference the 24x24 <symbol> defs via <use href="#icon-..." width="15" height="15"> with +20px title offset.
+  - Wrap text lines manually using <tspan x="..." dy="..."> within safe column char limits.
+  - TOTAL_HEIGHT = grid_bottom + 36 (here: 348 + 36 = 384).
+-->
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1080 384"
+     width="1080"
+     height="384"
+     font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+
+  <defs>
+    <!-- Optional arrowhead marker for pass-through connector lines (data-role="connector") -->
+    <marker id="connector-arrow"
+            viewBox="0 0 10 10"
+            refX="8"
+            refY="5"
+            markerWidth="6"
+            markerHeight="6"
+            orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#6B635B" />
+    </marker>
+
+    <!-- Directional Thermal & State Gradients (Stoneware Print peak stop-opacity <= 0.55) -->
+    <!-- Left-to-right aqua wash: overnight soak, wash/rinse, hydrate, boil/simmer -->
+    <linearGradient id="grad-water" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20" />
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.00" />
+    </linearGradient>
+
+    <!-- Bottom-up terracotta/saffron wash: flame, sauté, roast, tadka, bake, pressure cook -->
+    <linearGradient id="grad-heat" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#C2410C" stop-opacity="0.46" />
+      <stop offset="50%" stop-color="#EA580C" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.02" />
+    </linearGradient>
+
+    <!-- Top-down glacial blue wash: chill, freeze, cool down, rest -->
+    <linearGradient id="grad-cool" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.00" />
+    </linearGradient>
+
+    <!-- Pre-Built Minimalist 24x24 Single-Stroke Micro-Icons -->
+    <symbol id="icon-droplet" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2.5C12 2.5 6 9.5 6 14.5a6 6 0 0 0 12 0C18 9.5 12 2.5 12 2.5z" />
+      <path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5" />
+    </symbol>
+
+    <symbol id="icon-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2.5C12 2.5 18 8.5 18 14a6 6 0 0 1-12 0c0-2.5 1.2-4.8 2.7-6.5.3 1.8 1.5 3 2.5 3 0-3.2.8-5.6.8-8z" />
+    </symbol>
+
+    <symbol id="icon-cooker" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 11h16v6a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-6z" />
+      <path d="M2 12.5h2M20 12.5h2" />
+      <path d="M5 11c0-2.2 3.1-3.5 7-3.5s7 1.3 7 3.5" />
+      <path d="M12 4.5v3M10.5 4.5h3" />
+    </symbol>
+
+    <symbol id="icon-snowflake" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2v20M3.34 7l17.32 10M20.66 7L3.34 17M9.5 4.5L12 6.8l2.5-2.3M9.5 19.5L12 17.2l2.5 2.3" />
+    </symbol>
+
+    <symbol id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" />
+    </symbol>
+
+    <symbol id="icon-bowl" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 10h18a9 9 0 0 1-18 0z" />
+      <path d="M8 20h8M16.5 4L14 10" />
+    </symbol>
+  </defs>
+
+  <!-- Full-Bleed Stoneware Canvas Background (NOT data-role="cell") -->
+  <rect x="0" y="0" width="1080" height="384" fill="#F6F1E7" data-role="canvas" />
+
+  <!-- ======================================================================= -->
+  <!-- 1. SPLIT HEADER BAND (y=0, h=88 -> bottom=88, zero-gap across 1080px)   -->
+  <!-- ======================================================================= -->
+  <g id="section-header-title">
+    <rect x="0" y="0" width="588" height="88" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="header" />
+    <text x="20" y="50" font-size="34" font-weight="700" letter-spacing="1" fill="#1E1B18">
+      <tspan x="20" dy="0">{{DISH_TITLE}}</tspan>
+    </text>
+    <text x="20" y="73" font-size="11" font-weight="600" letter-spacing="0.8" fill="#6B635B">
+      <tspan x="20" dy="0">{{DIET}}</tspan>
+    </text>
+  </g>
+
+  <g id="section-header-serves">
+    <rect x="588" y="0" width="132" height="88" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="header" />
+    <text x="604" y="28" font-size="11" font-weight="700" letter-spacing="0.8" fill="#6B635B">
+      <tspan x="604" dy="0">SERVES</tspan>
+    </text>
+    <text x="604" y="60" font-size="22" font-weight="700" fill="#1E1B18">
+      <tspan x="604" dy="0">{{QTY}}</tspan>
+    </text>
+  </g>
+
+  <g id="section-header-time">
+    <rect x="720" y="0" width="156" height="88" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="header" />
+    <text x="736" y="28" font-size="11" font-weight="700" letter-spacing="0.8" fill="#6B635B">
+      <tspan x="736" dy="0">ACTIVE TIME</tspan>
+    </text>
+    <text x="736" y="58" font-size="22" font-weight="700" fill="#1E1B18">
+      <tspan x="736" dy="0">{{ACTIVE}}</tspan>
+    </text>
+    <text x="736" y="76" font-size="10" font-weight="600" letter-spacing="0.5" fill="#6B635B">
+      <tspan x="736" dy="0">{{TOTAL}}</tspan>
+    </text>
+  </g>
+
+  <g id="section-header-equipment">
+    <rect x="876" y="0" width="204" height="88" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="header" />
+    <text x="892" y="28" font-size="11" font-weight="700" letter-spacing="0.8" fill="#6B635B">
+      <tspan x="892" dy="0">EQUIPMENT</tspan>
+    </text>
+    <text x="892" y="50" font-size="14" font-weight="700" fill="#1E1B18">
+      <tspan x="892" dy="0">{{TOOL}}</tspan>
+      <tspan x="892" dy="18">{{SOURCE}}</tspan>
+    </text>
+  </g>
+
+  <!--
+    OPTIONAL NIGHT BEFORE BANNER (include ONLY when soaking/marinating/fermenting/chilling applies):
+    Pin at x=0, y=88, w=1080, h=44; shift SETUP down to y=132 and grid_top to y=176.
+
+    <g id="section-night-before">
+      <rect x="0" y="88" width="1080" height="44" rx="0"
+            fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+            data-role="cell" data-cell-type="setup" />
+      <rect x="0" y="88" width="1080" height="44" rx="0"
+            fill="url(#grad-water)" stroke="none" shape-rendering="crispEdges" data-role="overlay" />
+      <use href="#icon-moon" x="16" y="102" width="15" height="15" color="#0F766E" />
+      <use href="#icon-droplet" x="35" y="102" width="15" height="15" color="#0F766E" />
+      <text x="58" y="114" font-size="11" font-weight="700" letter-spacing="0.6" fill="#0F766E">
+        <tspan x="58" dy="0">NIGHT BEFORE:</tspan>
+      </text>
+      <text x="164" y="114" font-size="13" fill="#1E1B18">
+        <tspan x="164" dy="0">{{NIGHT_BEFORE_STEP}}</tspan>
+      </text>
+    </g>
+  -->
+
+  <!-- ======================================================================= -->
+  <!-- 2. SETUP BANNER (x=0, y=88, w=1080, h=44 -> bottom=132)                 -->
+  <!-- ======================================================================= -->
+  <g id="section-setup">
+    <rect x="0" y="88" width="1080" height="44" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="setup" />
+    <text x="16" y="114" font-size="11" font-weight="700" letter-spacing="0.6" fill="#9A3412">
+      <tspan x="16" dy="0">SETUP:</tspan>
+    </text>
+    <text x="72" y="114" font-size="13" fill="#1E1B18">
+      <tspan x="72" dy="0">{{SETUP_STEP}}</tspan>
+    </text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- 3. CONNECTED 3-COLUMN GRID (280 | 370 | 430 = 1080px, y=132..348)       -->
+  <!--    3 rows * 72px = 216px grid height (0px gaps, crispEdges)             -->
+  <!-- ======================================================================= -->
+
+  <!-- Column 1: Numbered Ingredient Rows (x=0, w=280, h=72 each) -->
+  <g id="cell-ingredient-0">
+    <rect x="0" y="132" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="151" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">01</tspan>
+    </text>
+    <text x="16" y="171" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">{{ITEM_1}}</tspan>
+    </text>
+    <text x="16" y="190" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">{{PREP_1}}</tspan>
+    </text>
+  </g>
+
+  <g id="cell-ingredient-1">
+    <rect x="0" y="204" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="223" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">02</tspan>
+    </text>
+    <text x="16" y="243" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">{{ITEM_2}}</tspan>
+    </text>
+    <text x="16" y="262" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">{{PREP_2}}</tspan>
+    </text>
+  </g>
+
+  <g id="cell-ingredient-2">
+    <rect x="0" y="276" width="280" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="ingredient" />
+    <text x="16" y="295" font-size="11" font-weight="700" fill="#6B635B">
+      <tspan x="16" dy="0">03</tspan>
+    </text>
+    <text x="16" y="315" font-size="16" font-weight="700" fill="#1E1B18">
+      <tspan x="16" dy="0">{{ITEM_3}}</tspan>
+    </text>
+    <text x="16" y="334" font-size="13" fill="#4A443E">
+      <tspan x="16" dy="0">{{PREP_3}}</tspan>
+    </text>
+  </g>
+
+  <!-- Column 2 (Stage 1): x=280, w=370 -->
+  <!-- Merged Rows 01-02 (y=132, h=144): #grad-heat + #icon-flame -->
+  <g id="cell-action-s1-saute">
+    <rect x="280" y="132" width="370" height="144" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="action" />
+    <rect x="280" y="132" width="370" height="144" rx="0"
+          fill="url(#grad-heat)" stroke="none" shape-rendering="crispEdges" data-role="overlay" />
+    <use href="#icon-flame" x="296" y="151" width="15" height="15" color="#9A3412" />
+    <text x="316" y="164" font-size="14" font-weight="700" fill="#9A3412">
+      <tspan x="316" dy="0">{{STAGE_1}}</tspan>
+    </text>
+    <text x="296" y="184" font-size="12" font-weight="700" fill="#C2410C">
+      <tspan x="296" dy="0">{{HEAT_TIME_1}}</tspan>
+    </text>
+    <text x="296" y="208" font-size="13" fill="#1E1B18">
+      <tspan x="296" dy="0">{{ACTION_1A}}</tspan>
+      <tspan x="296" dy="18">{{ACTION_1B}}</tspan>
+    </text>
+    <text x="296" y="254" font-size="12" font-style="italic" fill="#575049">
+      <tspan x="296" dy="0">{{DONE_1}}</tspan>
+    </text>
+  </g>
+
+  <!-- Row 03 (y=276, h=72): Neutral flat #F6F1E7 + #icon-bowl -->
+  <g id="cell-action-s1-prep">
+    <rect x="280" y="276" width="370" height="72" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="action" />
+    <use href="#icon-bowl" x="296" y="286" width="15" height="15" color="#4A443E" />
+    <text x="316" y="299" font-size="13" font-weight="700" fill="#1E1B18">
+      <tspan x="316" dy="0">{{STAGE_2}}</tspan>
+    </text>
+    <text x="296" y="318" font-size="13" fill="#4A443E">
+      <tspan x="296" dy="0">{{ACTION_2}}</tspan>
+    </text>
+    <text x="296" y="336" font-size="11.5" font-style="italic" fill="#575049">
+      <tspan x="296" dy="0">{{DONE_2}}</tspan>
+    </text>
+  </g>
+
+  <!-- Column 3 (Final): x=650, w=430, y=132, h=216 -> #grad-cool + #icon-snowflake -->
+  <g id="cell-final">
+    <rect x="650" y="132" width="430" height="216" rx="0"
+          fill="#F6F1E7" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="final" />
+    <rect x="650" y="132" width="430" height="216" rx="0"
+          fill="url(#grad-cool)" stroke="none" shape-rendering="crispEdges" data-role="overlay" />
+    <use href="#icon-snowflake" x="668" y="177" width="15" height="15" color="#0284C7" />
+    <text x="688" y="190" font-size="14" font-weight="700" fill="#0284C7">
+      <tspan x="688" dy="0">{{FINAL}}</tspan>
+    </text>
+    <text x="668" y="210" font-size="12" font-weight="700" fill="#0284C7">
+      <tspan x="668" dy="0">{{HEAT_TIME_3}}</tspan>
+    </text>
+    <text x="668" y="236" font-size="13" fill="#1E1B18">
+      <tspan x="668" dy="0">{{ACTION_3A}}</tspan>
+      <tspan x="668" dy="18">{{ACTION_3B}}</tspan>
+    </text>
+    <text x="668" y="284" font-size="12" font-style="italic" fill="#575049">
+      <tspan x="668" dy="0">{{DONE_3}}</tspan>
+    </text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- 4. COMPACT FOOTER STRIP (x=0, y=348, w=1080, h=36 -> TOTAL_HEIGHT=384)  -->
+  <!-- ======================================================================= -->
+  <g id="section-footer">
+    <rect x="0" y="348" width="1080" height="36" rx="0"
+          fill="#EDE6D8" stroke="#1E1B18" stroke-width="1" shape-rendering="crispEdges"
+          data-role="cell" data-cell-type="footer" />
+    <text x="16" y="370" font-size="12.5" font-weight="700" fill="#9A3412">
+      <tspan x="16" dy="0">WATCH-OUT:</tspan>
+    </text>
+    <text x="108" y="370" font-size="12.5" fill="#1E1B18">
+      <tspan x="108" dy="0">{{WATCH_OUT_TIP}}</tspan>
+    </text>
+  </g>
+
+</svg>
