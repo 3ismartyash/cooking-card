@@ -12,8 +12,8 @@ const commandPath = path.join(__dirname, '..', 'command', 'cooking-card.md');
 
 const SKILL_ID = 'cooking-card';
 const FALLBACK_DESCRIPTION =
-  'Generates a beginner-friendly, left-to-right tabular cooking card as a ' +
-  'standalone pure-SVG diagram from a dish name, fridge ingredients, recipe, ' +
+  'Generates a beginner-friendly, left-to-right PNG cooking card ' +
+  'from a dish name, fridge ingredients, recipe, ' +
   'URL, or modification request.';
 
 async function commandDefinition() {

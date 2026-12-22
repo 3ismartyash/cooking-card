@@ -118,8 +118,8 @@ class TestManifestsAndAssets(unittest.TestCase):
         for rel_path in VERSIONED_MANIFESTS:
             self.assertEqual(
                 parsed[rel_path].get("version"),
-                "1.0.0",
-                f"Expected version='1.0.0' in {rel_path}",
+                "1.1.0",
+                f"Expected version='1.1.0' in {rel_path}",
             )
 
         for rel_path in LICENSED_MANIFESTS:

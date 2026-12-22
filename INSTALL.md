@@ -35,12 +35,12 @@ Keep references and scripts beside SKILL.md. If you see cooking-card/cooking-car
 
 ## Check the result
 
-> Use Cooking Card to create an SVG for lemon rice for two. Read the bundled SVG template first. Attach the file and report whether you ran the validator.
+> Use Cooking Card to make a cooking card for lemon rice for two. Read the bundled template and report whether you ran the validator.
 
-Open the file. Check that ingredient rows meet the correct stages, text fits, and no template fields remain. Confirm the skill was selected in the assistant. A generated picture alone does not confirm activation.
+Download the PNG and open it in your phone's gallery. Check that ingredient rows meet the correct stages, text fits, and no template fields remain. Confirm the skill was selected in the assistant.
 
 For an optional local check, run `python3 scripts/validate_svg.py path/to/card.svg` from the extracted cooking-card folder with Python 3.10 or newer. On Windows use `py` in place of `python3`.
 
 ## Other assistants
 
-For Microsoft 365 Copilot, Grok or a chat without Skills, use file attachments only if the service accepts them. Extract the portable package and attach SKILL.md, references/svg-spec.md and references/svg-template.svg. Ask the assistant to follow the instructions for this chat and return SVG text if it cannot attach a file. This is a manual workflow. Native integration and bot hosting are not included.
+For Microsoft 365 Copilot, Grok or a chat without Skills, use file attachments only if the service accepts them. Extract the portable package and attach SKILL.md, references/svg-spec.md and references/svg-template.svg. Ask the assistant to follow the instructions for this chat. PNG delivery requires SVG rendering and file output.

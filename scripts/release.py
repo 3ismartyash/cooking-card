@@ -47,7 +47,7 @@ def main():
     chat = files.copy()
     chat["SKILL.md"] += (
         b"\n## ChatGPT delivery\n\nUse the bundled references in this workspace. "
-        b"Return a clickable download link to the SVG when file creation is available. "
+        b"Return a clickable download link to each generated PNG. "
         b"Never claim the validator ran without a successful tool result.\n"
     )
     assets.append(package("cooking-card-chatgpt", chat))

@@ -1,7 +1,7 @@
 {
   "name": "cooking-card",
-  "version": "1.0.0",
-  "description": "Convert any dish, recipe, URL, or fridge ingredients into a beginner-friendly, left-to-right pure-SVG cooking card.",
+  "version": "1.1.0",
+  "description": "Convert any dish, recipe, URL, or fridge ingredients into a beginner-friendly, left-to-right PNG cooking card.",
   "author": {
     "name": "cooking-card contributors"
   },
