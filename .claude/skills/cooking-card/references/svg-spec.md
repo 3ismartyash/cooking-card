@@ -1,6 +1,6 @@
 # Pure-SVG Cooking Card Specification (Stoneware & Terracotta Culinary Print)
 
-This document defines the strict pure-SVG layout, connected zero-gap geometry, typography, color, gradient, micro-icon, and tagging specification for generated cooking cards (`1080px` fixed width, dynamic height computed strictly from content). Every generated card MUST comply with every rule below and pass `scripts/validate_svg.py`.
+This document defines the strict pure-SVG layout, connected zero-gap geometry, typography, color, gradient, micro-icon, and tagging specification for generated cooking cards (`1080px` fixed width, dynamic height computed strictly from content). Check each generated card against the layout rules below and run the bundled SVG validator.
 
 ---
 

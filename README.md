@@ -1,6 +1,6 @@
 # Cooking Card
 
-Turn a dish name, ingredients, pasted recipe or recipe URL into a printable SVG. Read from left to right. Each cooking step spans the ingredients it uses.
+Turn a dish name, ingredients, pasted recipe or recipe URL into a PNG cooking card you can save to your phone. Read from left to right. Each cooking step spans the ingredients it uses.
 
 **[Download the skill](https://github.com/3ismartyash/cooking-card/releases/latest/download/cooking-card.zip)** · [ChatGPT package](https://github.com/3ismartyash/cooking-card/releases/latest/download/cooking-card-chatgpt.zip) · [Installation guide](INSTALL.md) · [Example cards](https://github.com/3ismartyash/cooking-card/releases/latest/download/cooking-card-examples.zip)
 
@@ -10,9 +10,13 @@ Turn a dish name, ingredients, pasted recipe or recipe URL into a printable SVG.
 2. Follow the [setup steps](INSTALL.md) for your platform.
 3. Start a new conversation and ask the following.
 
-> Use Cooking Card to make Chennai-style lemon rice for two. Include the preparation time, heat settings and a visual cue for each step. Attach the finished SVG.
+> Use Cooking Card to make Chennai-style lemon rice for two. Include the preparation time, heat settings and a visual cue for each step.
 
-Open the resulting file in a browser. Zoom in on a phone or print in landscape orientation. The saved card works offline. Creating a new card requires an AI assistant.
+Save the PNG and open it in your phone's gallery. You can zoom in or print in landscape orientation.
+
+## What's new in 1.1.0
+
+Cooking Card builds and validates its SVG layout, then exports a high-resolution PNG for download. You can still request the SVG. PNG delivery requires an assistant that can render SVG and attach files.
 
 ## Example cards
 
